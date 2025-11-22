@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+  <item>
+    <shape
+        android:shape="rectangle">
+      <corners android:radius="2dp"/>
+      <solid android:color="@color/white"/> <!-- Background color -->
+      <size
+          android:width="20dp"
+          android:height="20dp"/> <!-- Size of the button -->
+    </shape>
+  </item>
+</selector>

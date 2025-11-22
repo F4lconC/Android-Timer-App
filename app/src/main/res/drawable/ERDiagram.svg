@@ -1,0 +1,209 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="210mm"
+   height="297mm"
+   viewBox="0 0 210 297"
+   version="1.1"
+   id="svg5"
+   inkscape:version="1.2.2 (b0a8486541, 2022-12-01)"
+   sodipodi:docname="ERDiagram.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview7"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     showgrid="false"
+     inkscape:zoom="0.76969697"
+     inkscape:cx="1355.7283"
+     inkscape:cy="-583.99606"
+     inkscape:window-width="1900"
+     inkscape:window-height="1025"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1" />
+  <defs
+     id="defs2" />
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <g
+       id="g1629"
+       transform="translate(4.1020381e-6,-44.564399)">
+      <rect
+         style="fill:#aca793;stroke:#000000;stroke-width:0"
+         id="rect394"
+         width="94.730865"
+         height="25.966013"
+         x="357.91122"
+         y="-79.145485"
+         ry="6.4456248" />
+      <text
+         xml:space="preserve"
+         style="font-size:16.8749px;font-family:Arial;-inkscape-font-specification:Arial;fill:#ffffff;stroke:#000000;stroke-width:0"
+         x="373.93851"
+         y="-60.447712"
+         id="text556"
+         transform="scale(1.0047866,0.9952362)"><tspan
+           sodipodi:role="line"
+           id="tspan554"
+           style="fill:#ffffff;stroke-width:0"
+           x="373.93851"
+           y="-60.447712">Student</tspan></text>
+    </g>
+    <g
+       id="g1624"
+       transform="translate(-71.610099,31.82766)">
+      <rect
+         style="fill:#00ffff;stroke:#000000;stroke-width:0"
+         id="rect1546"
+         width="39.850895"
+         height="12.886508"
+         x="306.73868"
+         y="-136.101"
+         ry="6.443254" />
+      <text
+         xml:space="preserve"
+         style="font-size:6.69229px;font-family:Arial;-inkscape-font-specification:Arial;fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:0;stroke-dasharray:none"
+         x="308.87988"
+         y="-128.80305"
+         id="text1564"
+         transform="scale(1.0069797,0.99306868)"
+         inkscape:transform-center-x="39.581054"
+         inkscape:transform-center-y="-34.729963"><tspan
+           sodipodi:role="line"
+           id="tspan1562"
+           style="fill:#ffffff;stroke-width:0;stroke-dasharray:none"
+           x="308.87988"
+           y="-128.80305">first_name</tspan></text>
+    </g>
+    <rect
+       style="fill:#00ffff;stroke:#000000;stroke-width:0"
+       id="rect1576"
+       width="39.850895"
+       height="5.9974089"
+       x="260.09113"
+       y="-144.74004"
+       ry="2.9987044"
+       inkscape:transform-center-x="52.459782"
+       inkscape:transform-center-y="-28.817406" />
+    <g
+       id="g1602"
+       transform="matrix(1.0000006,0,0,0.78316544,-102.51738,-0.70972207)">
+      <rect
+         style="fill:#00ffff;stroke:#000000;stroke-width:0"
+         id="rect1590"
+         width="43.433388"
+         height="17.933605"
+         x="334.60458"
+         y="-170.29619"
+         ry="8.9668026" />
+      <text
+         xml:space="preserve"
+         style="font-size:7.5622px;font-family:Arial;-inkscape-font-specification:Arial;fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:0;stroke-dasharray:none"
+         x="378.13022"
+         y="-141.77913"
+         id="text1600"
+         transform="scale(0.89114288,1.1221545)"
+         inkscape:transform-center-x="39.581029"
+         inkscape:transform-center-y="-44.345635"><tspan
+           sodipodi:role="line"
+           id="tspan1598"
+           style="fill:#ffffff;stroke-width:0;stroke-dasharray:none"
+           x="378.13022"
+           y="-141.77913">student_num</tspan></text>
+    </g>
+    <g
+       id="g1619"
+       transform="translate(-103.04562,29.275446)">
+      <rect
+         style="fill:#00ffff;stroke:#000000;stroke-width:0"
+         id="rect1610"
+         width="39.850895"
+         height="12.886508"
+         x="336.61002"
+         y="-148.47063"
+         ry="6.443254" />
+      <text
+         xml:space="preserve"
+         style="font-size:6.69229px;font-family:Arial;-inkscape-font-specification:Arial;fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:0;stroke-dasharray:none"
+         x="338.54907"
+         y="-141.25902"
+         id="text1580"
+         transform="scale(1.0069797,0.99306868)"
+         inkscape:transform-center-x="39.581029"
+         inkscape:transform-center-y="-44.345635"><tspan
+           sodipodi:role="line"
+           id="tspan1578"
+           style="fill:#ffffff;stroke-width:0;stroke-dasharray:none"
+           x="338.54907"
+           y="-141.25902">last_name</tspan></text>
+    </g>
+    <path
+       style="fill:#ff2a2a;fill-opacity:1;stroke:#000000;stroke-width:0.816011;stroke-dasharray:none"
+       d="m 405.10159,-189.56468 0.71772,66.83435"
+       id="path1637"
+       inkscape:transform-center-x="0.5741584"
+       inkscape:transform-center-y="-33.262274" />
+    <path
+       style="fill:#ff2a2a;fill-opacity:1;stroke:#000000;stroke-width:0.807992;stroke-dasharray:none"
+       d="m 350.16715,-188.3877 55.78416,66.18913"
+       id="path1645"
+       inkscape:transform-center-x="27.977584"
+       inkscape:transform-center-y="-32.941158" />
+    <path
+       style="fill:#ff2a2a;fill-opacity:1;stroke:#000000;stroke-width:0.816011;stroke-dasharray:none"
+       d="m 376.72147,-189.03551 29.16377,66.83435"
+       id="path1643"
+       inkscape:transform-center-x="14.731253"
+       inkscape:transform-center-y="-33.262274" />
+    <path
+       style="fill:#ff2a2a;fill-opacity:1;stroke:#000000;stroke-width:0.807992;stroke-dasharray:none"
+       d="m 350.16715,-165.91389 55.78416,43.74972"
+       id="path1647"
+       inkscape:transform-center-x="27.977584"
+       inkscape:transform-center-y="-21.687053" />
+    <path
+       style="fill:#ff2a2a;fill-opacity:1;stroke:#000000;stroke-width:0.807992;stroke-dasharray:none"
+       d="m 350.16715,-148.0253 55.78416,25.8885"
+       id="path1649"
+       inkscape:transform-center-x="27.977584"
+       inkscape:transform-center-y="-12.729073" />
+    <path
+       style="fill:#ff2a2a;fill-opacity:1;stroke:#000000;stroke-width:0.807992;stroke-dasharray:none"
+       d="m 460.84373,-188.55298 -55.78416,66.18913"
+       id="path1673"
+       inkscape:transform-center-x="-27.977587"
+       inkscape:transform-center-y="-32.941158" />
+    <path
+       style="fill:#ff2a2a;fill-opacity:1;stroke:#000000;stroke-width:0.816011;stroke-dasharray:none"
+       d="m 434.28941,-189.20079 -29.16377,66.83435"
+       id="path1675"
+       inkscape:transform-center-x="-14.731256"
+       inkscape:transform-center-y="-33.262274" />
+    <path
+       style="fill:#ff2a2a;fill-opacity:1;stroke:#000000;stroke-width:0.807992;stroke-dasharray:none"
+       d="m 460.84373,-166.07917 -55.78416,43.74972"
+       id="path1677"
+       inkscape:transform-center-x="-27.977587"
+       inkscape:transform-center-y="-21.687053" />
+    <path
+       style="fill:#ff2a2a;fill-opacity:1;stroke:#000000;stroke-width:0.807992;stroke-dasharray:none"
+       d="m 460.84373,-148.19058 -55.78416,25.8885"
+       id="path1679"
+       inkscape:transform-center-x="-27.977587"
+       inkscape:transform-center-y="-12.729073" />
+  </g>
+</svg>

@@ -1,0 +1,1 @@
+on pause ve on stop için duracak resume gelirse hesaplama yapıp tekrardan başlayacak.

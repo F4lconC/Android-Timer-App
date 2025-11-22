@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity"
+    android:background="@color/bg_color"
+    android:layout_centerVertical="true">
+
+    <RelativeLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true">
+        <RelativeLayout
+            android:id="@+id/clock"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="16dp">
+
+            <TextView
+                android:id="@+id/hours"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="60sp"
+                android:text="00"
+                android:textColor="@color/white"
+                android:layout_centerVertical="true"/>
+            <TextView
+                android:id="@+id/colon1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="60sp"
+                android:text=":"
+                android:textColor="@color/white"
+                android:layout_toEndOf="@+id/hours"
+                android:layout_centerVertical="true"/>
+            <TextView
+                android:id="@+id/minutes"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="60sp"
+                android:text="00"
+                android:textColor="@color/white"
+                android:layout_toEndOf="@id/colon1"
+                android:layout_centerVertical="true"/>
+            <TextView
+                android:id="@+id/colon2"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="60sp"
+                android:text=":"
+                android:textColor="@color/white"
+                android:layout_toEndOf="@id/minutes"
+                android:layout_centerVertical="true"/>
+            <TextView
+                android:id="@+id/seconds"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="60sp"
+                android:text="00"
+                android:textColor="@color/white"
+                android:layout_toEndOf="@id/colon2"
+                android:layout_centerVertical="true"/>
+
+
+        </RelativeLayout>
+
+        <RelativeLayout
+            android:id="@+id/buttonLayout"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerHorizontal="true"
+            android:layout_below="@+id/clock"
+            android:layout_marginTop="60dp">
+
+            <Button
+                android:id="@+id/startButton"
+                android:layout_width="56dp"
+                android:layout_height="56dp"
+                android:drawableStart="@drawable/play"
+                android:paddingStart="18dp"
+                android:paddingEnd="14dp"
+                android:background="@drawable/circle_button_bg"
+                android:layout_marginHorizontal="10dp"/>
+            <Button
+                android:id="@+id/pauseButton"
+                android:layout_width="56dp"
+                android:layout_height="56dp"
+                android:drawableStart="@drawable/pause"
+                android:paddingStart="16dp"
+                android:paddingEnd="16dp"
+                android:background="@drawable/circle_button_bg"
+                android:layout_toEndOf="@id/startButton"
+                android:layout_marginHorizontal="10dp"/>
+
+            <Button
+                android:id="@+id/endButton"
+                android:layout_width="56dp"
+                android:layout_height="56dp"
+                android:drawableStart="@drawable/stop"
+                android:paddingStart="18dp"
+                android:paddingEnd="18dp"
+                android:background="@drawable/circle_button_bg"
+                android:layout_toEndOf="@id/startButton"
+                android:layout_marginHorizontal="10dp"/>
+
+        </RelativeLayout>
+
+        <RelativeLayout
+            android:id="@+id/sessionInputs"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerHorizontal="true"
+            android:layout_below="@id/buttonLayout"
+            android:layout_marginTop="60dp">
+
+            <TextView
+                android:id="@+id/sessionNameText"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="13sp"
+                android:text="Session Name"
+                android:textColor="@color/white"
+                android:layout_alignStart="@id/editTextTitle"/>
+
+            <EditText
+                android:id="@+id/editTextTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:ems="10"
+                android:background="@drawable/input_bg"
+                android:inputType="text"
+                android:textSize="14sp"
+                android:textColor="@color/white"
+                android:paddingStart="16dp"
+                android:paddingEnd="16dp"
+                android:paddingVertical="6dp"
+                android:layout_below="@id/sessionNameText"
+                tools:ignore="HardcodedText" />
+
+            <TextView
+                android:id="@+id/sessionDescriptionText"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="13sp"
+                android:text="How was your session?"
+                android:textColor="@color/white"
+                android:layout_below="@id/editTextTitle"
+                android:layout_alignStart="@id/editTextDescription"
+                android:layout_marginTop="8dp"/>
+
+            <EditText
+                android:id="@+id/editTextDescription"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:ems="10"
+                android:background="@drawable/input_bg"
+                android:textSize="14sp"
+                android:textColorHint="@color/button_color"
+                android:paddingStart="16dp"
+                android:paddingEnd="16dp"
+                android:paddingVertical="6dp"
+                tools:ignore="HardcodedText"
+                android:gravity="start|top"
+                android:inputType="textMultiLine"
+                android:layout_below="@id/sessionDescriptionText"/>
+
+        </RelativeLayout>
+    </RelativeLayout>
+
+</RelativeLayout>
